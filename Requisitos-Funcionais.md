@@ -29,6 +29,7 @@ Para que eu possa [garantir que o livro seja emprestado]
 
 **Critérios de aceitação**
 Critério 1: Para que um livro seja emprestado é necessário que sejam informados:data de empréstimo, livro e aluno
+Critério 2: G
 
 ### Estoria 5 - Consulta ao Acervo
 Como um [Gestor da biblioteca, funcionário da biblioteca e aluno]
