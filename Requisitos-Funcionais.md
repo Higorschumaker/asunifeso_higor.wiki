@@ -29,12 +29,12 @@ Para que eu possa [garantir que o livro seja emprestado]
 
 **Critérios de aceitação**
 Critério 1: Para que um livro seja emprestado é necessário que sejam informados:data de empréstimo, livro e aluno
-Critério 2: G
+Critério 2: Cada aluno pode ter no máximo 3 livros emprestados simultaneamente.
 
 ### Estoria 5 - Consulta ao Acervo
-Como um [Gestor da biblioteca, funcionário da biblioteca e aluno]
+Como um [Gestor da biblioteca, funcionário, aluno]
 Eu preciso [Consultar o acervo]
-Para que eu possa [garantir acervo seja consultado]
+Para que eu possa [verificar a disponibilidade de um livro]
 
 **Critérios de aceitação**
-Critério 1: Para que o acervo seja consultado é necessário que sejam informados: dados da consulta
+Critério 1: Para que o acervo seja consultado é necessário que sejam informados: nome do livro ou código do livro
