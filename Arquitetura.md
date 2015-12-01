@@ -10,3 +10,4 @@
 
 ### Diagrama de Componentes
 
+![](http://pt-br.tinypic.com/r/993qjp/9)
